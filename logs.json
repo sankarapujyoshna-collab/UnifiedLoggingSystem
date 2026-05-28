@@ -1,0 +1,5 @@
+{"module": "evaluation", "event": "score_generated", "timestamp": "2026-05-27T14:54:04.699479", "data": {"score": 95}}
+{"module": "authentication", "event": "user_login", "timestamp": "2026-05-27T14:56:30.429105", "data": {"username": "john"}}
+{"module": "evaluation", "event": "score_generated", "timestamp": "2026-05-27T14:57:12.395243", "data": {"score": 90}}
+{"module": "chatbot", "event": "response_generated", "timestamp": "2026-05-27T14:57:39.761265", "data": {"message": "Hello User"}}
+{"module": "chatbot", "event": "response_generated", "timestamp": "2026-05-28T10:38:23.037942", "data": {"message": "Hello User"}}

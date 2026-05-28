@@ -1,0 +1,26 @@
+UNIFIED LOGGING SCHEMA
+
+Fields:
+
+1. module
+   - Name of the module generating the log
+
+2. event
+   - Type of event occurring
+
+3. timestamp
+   - Time of log creation in ISO format
+
+4. data
+   - Additional event-related information
+
+Example:
+
+{
+  "module": "evaluation",
+  "event": "score_generated",
+  "timestamp": "2026-05-27T10:00:00",
+  "data": {
+    "score": 95
+  }
+}
